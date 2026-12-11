@@ -27,7 +27,7 @@ MeGit intends to make it easy to just use EGit. It hence doesn't add any functio
 
 Download the archive for your operating system from the [releases](https://github.com/eclipsesource/megit/releases), unpack the archive and run the `megit` or `megit.exe`. You'll need to select a workspace location to store your metadata.
 
-MeGit requires Java 21, but ships with a Java runtime environment.
+MeGit requires Java 25, but ships with a Java runtime environment.
 
 # Building
 
@@ -63,3 +63,5 @@ The runnable product will be available in `com.eclipsesource.megit.product/targe
 - 0.9.0 Update to Eclipse EGit 2025-06
 - 0.10.0 Update to Eclipse EGit 2025-12
 - 0.11.0 Update to Eclipse EGit 2026-03
+- 0.12.0 Update to Eclipse EGit 2026-12
+  - Switches to Java 25
