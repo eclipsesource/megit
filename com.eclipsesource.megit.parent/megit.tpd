@@ -1,9 +1,8 @@
 target "MeGit Target"
 with source requirements
-location "https://download.eclipse.org/releases/2026-03" {
+location "https://download.eclipse.org/releases/2026-12" {
 	org.eclipse.jgit.feature.group
 	org.eclipse.jgit.gpg.bc.feature.group
-	org.eclipse.jgit.ssh.jsch.feature.group
 	org.eclipse.jgit.http.apache.feature.group
 	org.eclipse.jgit.ssh.apache.feature.group
 	org.eclipse.jgit.lfs.feature.group
@@ -36,44 +35,44 @@ location "https://download.eclipse.org/releases/2026-03" {
 	org.joni
 	org.snakeyaml.engine
 	
-	// https://github.com/eclipse-egit/egit/blob/v7.6.0.202603022253-r/org.eclipse.egit.target/releasetrain/4.39-2026-03.tpd
+	// https://github.com/eclipse-egit/egit/blob/v8.0.0.202612011533-r/org.eclipse.egit.target/releasetrain/4.42-2026-12.tpd
 	// Eclipse platform
-	biz.aQute.bnd.util 
-	biz.aQute.bndlib 
+	biz.aQute.bnd.util
+	biz.aQute.bndlib
 	biz.aQute.repository
-	biz.aQute.resolve 
-	bndtools.jareditor 
-	com.sun.el.javax.el 
-	javax.activation 
-	org.bndtools.headless.build.manager 
-	org.bndtools.headless.build.plugin.gradle 
-	org.bndtools.templates.template 
-	org.bndtools.templating 
-	org.bndtools.versioncontrol.ignores.manager 
-	org.bndtools.versioncontrol.ignores.plugin.git 
-	org.commonmark 
-	org.eclipse.e4.tools.emf.ui 
-	org.eclipse.e4.tools.services 
-	org.eclipse.e4.ui.progress 
-	org.eclipse.e4.ui.workbench 
-	org.eclipse.ecf.core.feature.feature.group 
-	org.eclipse.ecf.filetransfer 
-	org.eclipse.emf.sdk.feature.group 
-	org.eclipse.equinox.http.service.api 
-	org.eclipse.equinox.http.servlet 
-	org.eclipse.equinox.p2.director 
-	org.eclipse.equinox.sdk.feature.group 
-	org.eclipse.jdt.core.manipulation 
-	org.eclipse.jdt.ui 
-	org.eclipse.jetty.ee8.security 
-	org.eclipse.jetty.ee8.server 
-	org.eclipse.jetty.ee8.servlet 
-	org.eclipse.pde.bnd.ui 
-	org.eclipse.pde.core 
+	biz.aQute.resolve
+	bndtools.jareditor
+	com.sun.el.javax.el
+	org.bndtools.headless.build.manager
+	org.bndtools.headless.build.plugin.gradle
+	org.bndtools.templates.template
+	org.bndtools.templating
+	org.bndtools.versioncontrol.ignores.manager
+	org.bndtools.versioncontrol.ignores.plugin.git
+	org.commonmark
+	org.eclipse.e4.tools.emf.ui
+	org.eclipse.e4.tools.services
+	org.eclipse.e4.ui.progress
+	org.eclipse.e4.ui.workbench
+	org.eclipse.ecf.core.feature.feature.group
+	org.eclipse.ecf.filetransfer
+	org.eclipse.emf.sdk.feature.group
+	org.eclipse.equinox.http.service.api
+	org.eclipse.equinox.http.servlet
+	org.eclipse.equinox.p2.director
+	org.eclipse.equinox.sdk.feature.group
+	org.eclipse.jdt.core.manipulation
+	org.eclipse.jdt.ui
+	org.eclipse.jetty.ee8.security
+	org.eclipse.jetty.ee8.server
+	org.eclipse.jetty.ee8.servlet
+	org.eclipse.pde.bnd.ui
+	org.eclipse.pde.core
 	org.eclipse.sdk.ide
 	org.eclipse.search.core
-	org.eclipse.swt.tools.base
+	org.osgi.service.event
 	org.osgi.service.http.whiteboard
+	org.osgi.service.prefs
 	org.osgi.service.repository
 	org.sat4j.core
 	org.sat4j.pb
@@ -82,16 +81,14 @@ location "https://download.eclipse.org/releases/2026-03" {
 	org.eclipse.tools.layout.spy
 }
 
-// https://github.com/eclipse-egit/egit/blob/v7.6.0.202603022253-r/org.eclipse.egit.target/orbit/orbit-4.39.tpd
-location "https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/2026-03" {
-	aQute.libg [7.2.1.202601121903,7.2.1.202601121903]
-	bndtools.api [7.2.1.202601121903,7.2.1.202601121903]
-	com.ibm.icu [78.2.0,78.2.0]
-	com.jcraft.jsch [0.1.55.v20230916-1400,0.1.55.v20230916-1400]
-	com.jcraft.jsch.source [0.1.55.v20230916-1400,0.1.55.v20230916-1400]
-	com.jcraft.jzlib [1.1.3.v20230916-1400,1.1.3.v20230916-1400]
-	com.jcraft.jzlib.source [1.1.3.v20230916-1400,1.1.3.v20230916-1400]
-	com.github.weisj.jsvg [2.0.0,2.0.0]
+// https://github.com/eclipse-egit/egit/blob/v8.0.0.202612011533-r/org.eclipse.egit.target/orbit/orbit-4.42.tpd
+location "https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/2026-12" {
+	aQute.libg [7.5.0.202611121014,7.5.0.202611121014]
+	bndtools.api [7.5.0.202611121014,7.5.0.202611121014]
+	com.ibm.icu [79.1.0,79.1.0]
+	com.github.mwiede.jsch [2.28.8,2.28.8]
+	com.github.weisj.jsvg [2.2.0,2.2.0]
+	com.github.weisj.jsvg.logging.slf4j [2.2.0,2.2.0]
 	jakarta.activation-api [2.1.4,2.1.4]
 	jakarta.annotation-api [1.3.5,1.3.5]
 	jakarta.annotation-api [2.1.1,2.1.1]
@@ -99,61 +96,87 @@ location "https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/2026
 	jakarta.inject.jakarta.inject-api  [2.0.1,2.0.1]
 	jakarta.xml.bind-api [2.3.3,2.3.3]
 	jakarta.xml.bind-api [4.0.5,4.0.5]
-	javax.servlet-api [3.1.0,3.1.0] 
-	junit-jupiter-api [5.14.3,5.14.3]
-	junit-jupiter-engine [5.14.3,5.14.3]
-	junit-jupiter-migrationsupport [5.14.3,5.14.3]
-	junit-jupiter-params [5.14.3,5.14.3]
-	junit-platform-commons [1.14.3,1.14.3]
-	junit-platform-engine [1.14.3,1.14.3]
-	junit-platform-launcher [1.14.3,1.14.3]
-	junit-platform-runner [1.14.3,1.14.3]
-	junit-platform-suite-api [1.14.3,1.14.3]
-	junit-platform-suite-commons [1.14.3,1.14.3]
-	junit-platform-suite-engine [1.14.3,1.14.3]
-	junit-vintage-engine [5.14.3,5.14.3]
-	org.apache.ant [1.10.15.v20240901-1000,1.10.15.v20240901-1000]
-	org.apache.ant.source [1.10.15.v20240901-1000,1.10.15.v20240901-1000]
-	org.apache.aries.spifly.dynamic.bundle [1.3.7,1.3.7]
-	org.apache.batik.constants [1.19.0.v20250506-1400,1.19.0.v20250506-1400]
-	org.apache.batik.css [1.19.0.v20250506-1400,1.19.0.v20250506-1400]
-	org.apache.batik.i18n [1.19.0.v20250506-1400,1.19.0.v20250506-1400]
-	org.apache.batik.util [1.19.0.v20250506-1400,1.19.0.v20250506-1400]
-	org.apache.commons.logging [1.2.0,1.2.0]
-	org.apache.commons.logging.source [1.2.0,1.2.0]
+	junit-jupiter-api [5.14.4,5.14.4]
+	junit-jupiter-api [6.1.3,6.1.3]
+	junit-jupiter-engine [5.14.4,5.14.4]
+	junit-jupiter-engine [6.1.3,6.1.3]
+	junit-jupiter-migrationsupport [5.14.4,5.14.4]
+	junit-jupiter-migrationsupport [6.1.3,6.1.3]
+	junit-jupiter-params [5.14.4,5.14.4]
+	junit-jupiter-params [6.1.3,6.1.3]
+	junit-platform-commons [1.14.4,1.14.4]
+	junit-platform-commons [6.1.3,6.1.3]
+	junit-platform-engine [1.14.4,1.14.4]
+	junit-platform-engine [6.1.3,6.1.3]
+	junit-platform-launcher [1.14.4,1.14.4]
+	junit-platform-launcher [6.1.3,6.1.3]
+	junit-platform-runner [1.14.4, 1.14.4]
+	junit-platform-suite-api [1.14.4,1.14.4]
+	junit-platform-suite-api [6.1.3,6.1.3]
+	junit-platform-suite-commons [1.14.4, 1.14.4]
+	junit-platform-suite-engine [1.14.4,1.14.4]
+	junit-platform-suite-engine [6.1.3,6.1.3]
+	junit-vintage-engine [5.14.4,5.14.4]
+	junit-vintage-engine [6.1.3,6.1.3]
+	org.apache.ant [1.10.18.v20260906-1000,1.10.18.v20260906-1000]
+	org.apache.ant.source [1.10.18.v20260906-1000,1.10.18.v20260906-1000]
+	org.apache.aries.spifly.dynamic.bundle [1.3.8,1.3.8]
+	org.apache.batik.constants [1.20.0.v20261020-1000,1.20.0.v20261020-1000]
+	org.apache.batik.css [1.20.0.v20261020-1000,1.20.0.v20261020-1000]
+	org.apache.batik.i18n [1.20.0.v20261020-1000,1.20.0.v20261020-1000]
+	org.apache.batik.util [1.20.0.v20261020-1000,1.20.0.v20261020-1000]
+	org.apache.felix.scr [2.3.0,2.3.0]
+	org.apache.felix.gogo.command [1.1.2,1.1.2]
+	org.apache.felix.gogo.runtime [1.2.0,1.2.0]
+	org.apache.felix.gogo.shell [1.1.4,1.1.4]
 	org.apache.httpcomponents.httpclient [4.5.14,4.5.14]
 	org.apache.httpcomponents.httpclient.source [4.5.14,4.5.14]
 	org.apache.httpcomponents.httpcore [4.4.16,4.4.16]
 	org.apache.httpcomponents.httpcore.source [4.4.16,4.4.16]
 	org.apiguardian.api [1.1.2,1.1.2]
-	org.apache.xmlgraphics [2.11.0.v20250506-1400,2.11.0.v20250506-1400]
-	org.apache.lucene.analysis-common [10.3.2.v20251117-1800,10.3.2.v20251117-1800]
-	org.apache.lucene.analysis-smartcn [10.3.2.v20251117-1800,10.3.2.v20251117-1800]
-	org.apache.lucene.core [10.3.2.v20251117-1800,10.3.2.v20251117-1800]
-	org.commonmark [0.27.1,0.27.1]
-	org.commonmark.ext-gfm-tables [0.27.1,0.27.1]
+	org.apache.xmlgraphics [2.12.0.v20261020-1000,2.12.0.v20261020-1000]
+	org.apache.lucene.analysis-common [10.6.0.v20261030-1000,10.6.0.v20261030-1000]
+	org.apache.lucene.analysis-smartcn [10.6.0.v20261030-1000,10.6.0.v20261030-1000]
+	org.apache.lucene.core [10.6.0.v20261030-1000,10.6.0.v20261030-1000]
+	org.commonmark [0.33.0,0.33.0]
+	org.commonmark.ext-gfm-tables [0.33.0,0.33.0]
 	org.eclipse.orbit.xml-apis-ext [1.0.0.v20240917-0534,1.0.0.v20240917-0534]
 	org.hamcrest [3.0.0,3.0.0]
 	org.hamcrest.source [3.0.0,3.0.0]
 	org.junit [4.13.2.v20240929-1000,4.13.2.v20240929-1000]
 	org.junit.source [4.13.2.v20240929-1000,4.13.2.v20240929-1000]
-	org.objectweb.asm [9.9.1, 9.9.1]
-	org.objectweb.asm.source [9.9.1, 9.9.1]
-	org.objectweb.asm.commons [9.9.1,9.9.1]
-	org.objectweb.asm.tree [9.9.1, 9.9.1]
-	org.objectweb.asm.tree.analysis [9.9.1, 9.9.1]
-	org.objectweb.asm.util [9.9.1, 9.9.1]
-	org.objenesis [3.5.0,3.5.0]
-	org.objenesis.source [3.5.0,3.5.0]
+	org.mortbay.jasper.mortbay-apache-jsp [10.1.62,10.1.62]
+	org.objectweb.asm [9.11.1, 9.11.1]
+	org.objectweb.asm.source [9.11.1, 9.11.1]
+	org.objectweb.asm.commons [9.11.1, 9.11.1]
+	org.objectweb.asm.tree [9.11.1, 9.11.1]
+	org.objectweb.asm.tree.analysis [9.11.1, 9.11.1]
+	org.objectweb.asm.util [9.11.1, 9.11.1]
+	org.objenesis [3.6.0,3.6.0]
+	org.objenesis.source [3.6.0,3.6.0]
 	org.opentest4j [1.3.0,1.3.0]
 	org.osgi.namespace.contract [1.0.0.201505202024,1.0.0.201505202024]
 	org.osgi.namespace.extender [1.0.1.201505202024,1.0.1.201505202024]
 	org.osgi.namespace.service [1.0.0.201505202024,1.0.0.201505202024]
 	org.osgi.service.cm [1.6.1.202109301733,1.6.1.202109301733]
-	org.osgi.service.cm.source [1.6.1.202109301733,1.6.1.202109301733]
+	org.osgi.service.component [1.5.1.202212101352,1.5.1.202212101352]
+	org.osgi.service.coordinator [1.0.2.201505202024,1.0.2.201505202024]
+	org.osgi.service.device [1.1.1.202109301733,1.1.1.202109301733]
+	org.osgi.service.log.stream [1.0.0.202109301733,1.0.0.202109301733]
+	org.osgi.service.metatype [1.4.1.202109301733,1.4.1.202109301733]
+	org.osgi.service.provisioning [1.2.0.201505202024,1.2.0.201505202024]
+	org.osgi.service.upnp [1.2.1.202109301733,1.2.1.202109301733]
+	org.osgi.service.useradmin [1.1.1.202109301733,1.1.1.202109301733]
+	org.osgi.service.wireadmin [1.0.2.202109301733,1.0.2.202109301733]
+	org.osgi.util.function [1.2.0.202109301733,1.2.0.202109301733]
+	org.osgi.util.measurement [1.0.2.201802012109,1.0.2.201802012109]
+	org.osgi.util.position [1.0.1.201505202026,1.0.1.201505202026]
+	org.osgi.util.promise [1.3.0.202212101352,1.3.0.202212101352]
+	org.osgi.util.pushstream [1.1.0.202212101352,1.1.0.202212101352]
+	org.osgi.util.xml [1.0.2.202109301733,1.0.2.202109301733]
 }
 
-// https://github.com/eclipse-egit/egit/blob/v7.6.0.202603022253-r/org.eclipse.egit.target/maven/dependencies.tpd
+// https://github.com/eclipse-egit/egit/blob/v8.0.0.202612011533-r/org.eclipse.egit.target/maven/dependencies.tpd
 maven apache
 	scope = compile
 	dependencyDepth = none
@@ -163,7 +186,7 @@ maven apache
 	dependency {
 		groupId = "commons-codec"
 		artifactId = "commons-codec"
-		version = "1.21.0"
+		version = "1.23.0"
 	}
 	dependency {
 		groupId = "org.apache.commons"
@@ -173,17 +196,17 @@ maven apache
 	dependency {
 		groupId = "org.apache.commons"
 		artifactId = "commons-lang3"
-		version = "3.20.0"
+		version = "3.22.0"
 	}
 	dependency {
 		groupId = "commons-io"
 		artifactId = "commons-io"
-		version = "2.21.0"
+		version = "2.22.0"
 	}
 	dependency {
 		groupId = "commons-logging"
 		artifactId = "commons-logging"
-		version = "1.3.5"
+		version = "1.4.0"
 	}
 }
 
@@ -222,22 +245,22 @@ maven bouncycastle
 	dependency {
 		groupId = "org.bouncycastle"
 		artifactId = "bcpg-jdk18on"
-		version = "1.83"
+		version = "1.87"
 	}
 	dependency {
 		groupId = "org.bouncycastle"
 		artifactId = "bcprov-jdk18on"
-		version = "1.83"
+		version = "1.87"
 	}
 	dependency {
 		groupId = "org.bouncycastle"
 		artifactId = "bcpkix-jdk18on"
-		version = "1.83"
+		version = "1.87"
 	}
 	dependency {
 		groupId = "org.bouncycastle"
 		artifactId = "bcutil-jdk18on"
-		version = "1.83"
+		version = "1.87"
 	}
 }
 
@@ -250,12 +273,12 @@ maven bytebuddy
 	dependency {
 		groupId = "net.bytebuddy"
 		artifactId = "byte-buddy"
-		version = "1.18.5"
+		version = "1.18.17"
 	}
 	dependency {
 		groupId = "net.bytebuddy"
 		artifactId = "byte-buddy-agent"
-		version = "1.18.5"
+		version = "1.18.17"
 	}
 }
 
@@ -268,7 +291,7 @@ maven gson
 	dependency {
 		groupId = "com.google.code.gson"
 		artifactId = "gson"
-		version = "2.13.2"
+		version = "2.15.0"
 	}
 }
 
@@ -292,44 +315,44 @@ maven jetty
 	includeSources
 {
 	dependency {
-		groupId = "org.eclipse.jetty.ee10"
-		artifactId = "jetty-ee10-servlet"
-		version = "12.1.6"
+		groupId = "org.eclipse.jetty.ee11"
+		artifactId = "jetty-ee11-servlet"
+		version = "12.1.15"
 	}
 	dependency {
 		groupId = "org.eclipse.jetty"
 		artifactId = "jetty-http"
-		version = "12.1.6"
+		version = "12.1.15"
 	}
 	dependency {
 		groupId = "org.eclipse.jetty"
 		artifactId = "jetty-io"
-		version = "12.1.6"
+		version = "12.1.15"
 	}
 	dependency {
 		groupId = "org.eclipse.jetty"
 		artifactId = "jetty-security"
-		version = "12.1.6"
+		version = "12.1.15"
 	}
 	dependency {
 		groupId = "org.eclipse.jetty"
 		artifactId = "jetty-server"
-		version = "12.1.6"
+		version = "12.1.15"
 	}
 	dependency {
 		groupId = "org.eclipse.jetty"
 		artifactId = "jetty-session"
-		version = "12.1.6"
+		version = "12.1.15"
 	}
 	dependency {
 		groupId = "org.eclipse.jetty"
 		artifactId = "jetty-util"
-		version = "12.1.6"
+		version = "12.1.15"
 	}
 	dependency {
 		groupId = "org.eclipse.jetty"
 		artifactId = "jetty-util-ajax"
-		version = "12.1.6"
+		version = "12.1.15"
 	}
 	dependency {
 		groupId = "jakarta.servlet"
@@ -347,12 +370,12 @@ maven jna
 	dependency {
 		groupId = "net.java.dev.jna"
 		artifactId = "jna"
-		version = "5.18.1"
+		version = "5.19.1"
 	}
 	dependency {
 		groupId = "net.java.dev.jna"
 		artifactId = "jna-platform"
-		version = "5.18.1"
+		version = "5.19.1"
 	}
 }
 
@@ -365,7 +388,7 @@ maven mockito
 	dependency {
 		groupId = "org.mockito"
 		artifactId = "mockito-core"
-		version = "5.21.0"
+		version = "5.24.0"
 	}
 }
 
@@ -378,12 +401,12 @@ maven sshd
 	dependency {
 		groupId = "org.apache.sshd"
 		artifactId = "sshd-osgi"
-		version = "2.17.1"
+		version = "2.20.1"
 	}
 	dependency {
 		groupId = "org.apache.sshd"
 		artifactId = "sshd-sftp"
-		version = "2.17.1"
+		version = "2.20.1"
 	}
 }
 
@@ -396,17 +419,17 @@ maven slf4j
 	dependency {
 		groupId = "org.slf4j"
 		artifactId = "slf4j-api"
-		version = "2.0.17"
+		version = "2.0.20"
 	}
 	dependency {
 		groupId = "org.slf4j"
 		artifactId = "slf4j-simple"
-		version = "2.0.17"
+		version = "2.0.20"
 	}
 	dependency {
 		groupId = "org.slf4j"
 		artifactId = "jcl-over-slf4j"
-		version = "2.0.17"
+		version = "2.0.20"
 	}
 }
 
@@ -419,7 +442,7 @@ maven xz
 	dependency {
 		groupId = "org.tukaani"
 		artifactId = "xz"
-		version = "1.11"
+		version = "1.12"
 	}
 }
 
@@ -453,7 +476,7 @@ maven osgi
 }
 
 // Extras
-location "https://download.eclipse.org/justj/jres/21/updates/release/latest" {
+location "https://download.eclipse.org/justj/jres/25/updates/release/latest" {
   org.eclipse.justj.openjdk.hotspot.jre.full.feature.group
 }
 maven extras-megit
@@ -465,6 +488,6 @@ maven extras-megit
 	dependency {
 		groupId = "org.junit.platform"
 		artifactId = "junit-platform-commons"
-		version = "1.14.3"
+		version = "1.14.4"
 	}
 }
