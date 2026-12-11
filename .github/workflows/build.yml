@@ -10,24 +10,24 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - name: Set up JDK 25
-      uses: actions/setup-java@v3
+      uses: actions/setup-java@v6
       with:
         java-version: '25'
         distribution: 'temurin'
         cache: maven
     - name: Set up Maven
-      uses: stCarolas/setup-maven@v4.5
+      uses: stCarolas/setup-maven@v5.1
       with:
         maven-version: 3.9.16
     - name: Build (mvn package)
       run: mvn -B package --file com.eclipsesource.megit.parent/pom.xml
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v7
       with:
         path: ./com.eclipsesource.megit.product/target/products/megit-*-linux.gtk.x86_64.tar.gz
         name: megit-${{ github.run_id }}-linux.gtk.x86_64.tar.gz
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v7
       with:
         path: ./com.eclipsesource.megit.product/target/products/megit-*-win32.win32.x86_64.zip
         name: megit-${{ github.run_id }}-win32.win32.x86_64.zip
